@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="480" viewBox="0 0 780 480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="390.0" y="30" text-anchor="middle" font-size="20">option_sobol: Время выполнения</text>
+<line x1="85" y1="415.0" x2="750" y2="415.0" stroke="#ddd"/>
+<text x="73" y="420.0" text-anchor="end" font-size="12">0</text>
+<line x1="85" y1="343.0" x2="750" y2="343.0" stroke="#ddd"/>
+<text x="73" y="348.0" text-anchor="end" font-size="12">0.00267</text>
+<line x1="85" y1="271.0" x2="750" y2="271.0" stroke="#ddd"/>
+<text x="73" y="276.0" text-anchor="end" font-size="12">0.00535</text>
+<line x1="85" y1="199.0" x2="750" y2="199.0" stroke="#ddd"/>
+<text x="73" y="204.0" text-anchor="end" font-size="12">0.00802</text>
+<line x1="85" y1="127.0" x2="750" y2="127.0" stroke="#ddd"/>
+<text x="73" y="132.0" text-anchor="end" font-size="12">0.0107</text>
+<line x1="85" y1="55.0" x2="750" y2="55.0" stroke="#ddd"/>
+<text x="73" y="60.0" text-anchor="end" font-size="12">0.0134</text>
+<text x="85.0" y="439" text-anchor="middle" font-size="12">1</text>
+<text x="180.0" y="439" text-anchor="middle" font-size="12">2</text>
+<text x="370.0" y="439" text-anchor="middle" font-size="12">4</text>
+<text x="750.0" y="439" text-anchor="middle" font-size="12">8</text>
+<polyline points="85.0,382.6 180.0,398.1 370.0,405.0 750.0,403.7" fill="none" stroke="#2456a6" stroke-width="2.5"/>
+<circle cx="85.0" cy="382.6" r="4" fill="#2456a6"/>
+<circle cx="180.0" cy="398.1" r="4" fill="#2456a6"/>
+<circle cx="370.0" cy="405.0" r="4" fill="#2456a6"/>
+<circle cx="750.0" cy="403.7" r="4" fill="#2456a6"/>
+<line x1="85" y1="462" x2="109" y2="462" stroke="#2456a6" stroke-width="3"/>
+<text x="115" y="466" font-size="12">100000</text>
+<polyline points="85.0,93.6 180.0,251.0 370.0,328.9 750.0,334.5" fill="none" stroke="#d14a30" stroke-width="2.5"/>
+<circle cx="85.0" cy="93.6" r="4" fill="#d14a30"/>
+<circle cx="180.0" cy="251.0" r="4" fill="#d14a30"/>
+<circle cx="370.0" cy="328.9" r="4" fill="#d14a30"/>
+<circle cx="750.0" cy="334.5" r="4" fill="#d14a30"/>
+<line x1="210" y1="462" x2="234" y2="462" stroke="#d14a30" stroke-width="3"/>
+<text x="240" y="466" font-size="12">1000000</text>
+<text x="390.0" y="462" text-anchor="middle" font-size="13">Потоки</text>
+<text transform="translate(20 240.0) rotate(-90)" text-anchor="middle" font-size="13">Секунды</text>
+</svg>
